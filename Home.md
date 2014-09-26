@@ -11,3 +11,4 @@ Command  | Description
  n       | Next forward search
  N       | Previous search
  ?       | reverse search
+ ~       | Toggle case
