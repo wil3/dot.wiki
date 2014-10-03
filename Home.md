@@ -12,3 +12,4 @@ Command  | Description
  N       | Previous search
  ?       | reverse search
  ~       | Toggle case
+ *       | Search for work under cursor
