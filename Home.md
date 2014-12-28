@@ -11,3 +11,5 @@ Command  | Description
  ?       | reverse search
  ~       | Toggle case
  *       | Search for word under cursor
+ ,w or ,x | Next buffer
+,q or ,z | Previous buffer
