@@ -1,3 +1,9 @@
+Tmux
+Command   | Description
+----------|------------
+Ctr+b + [ | scroll
+
+
 
 Command  | Description 
 -------- | -----------
