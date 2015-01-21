@@ -1,7 +1,9 @@
 Tmux
+
 Command   | Description
 ----------|------------
 Ctr+b + [ | scroll
+
 
 
 
