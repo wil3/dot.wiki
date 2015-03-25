@@ -1,3 +1,7 @@
+Cheat Sheet
+
+https://github.com/avelino/vim-bootstrap
+
 Tmux
 
 Command   | Description
@@ -21,3 +25,4 @@ Command  | Description
  *       | Search for word under cursor
  ,w or ,x | Next buffer
 ,q or ,z | Previous buffer
+,c       | Close tab
