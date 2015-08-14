@@ -15,7 +15,10 @@ Vim
 Command  | Description 
 -------- | -----------
 :set spell | Set spell check for latex
+    ]s    | next miss spell
+[s       | previous miss spell
 z=       | Get suggestions for miss spelling
+zg       | add to dictionary
  1G      | First line
  G       | Last line
  o       | Insert below
