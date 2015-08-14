@@ -9,10 +9,13 @@ Command   | Description
 Ctr+b + [ | scroll
 
 
+Vim
 
 
 Command  | Description 
 -------- | -----------
+:set spell | Set spell check for latex
+z=       | Get suggestions for miss spelling
  1G      | First line
  G       | Last line
  o       | Insert below
